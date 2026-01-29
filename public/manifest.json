@@ -8,16 +8,69 @@
   "theme_color": "#2563eb",
   "orientation": "portrait",
   "gcm_sender_id": "482941778795",
+  "scope": "/",
+  "lang": "tr",
+  "dir": "ltr",
+  "categories": ["lifestyle", "health", "social"],
+  "screenshots": [
+    {
+      "src": "/screenshot-wide.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Ezel Bebek Ana Ekran"
+    },
+    {
+      "src": "/screenshot-narrow.png",
+      "sizes": "750x1334",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Ezel Bebek Mobil Görünüm"
+    }
+  ],
   "icons": [
     {
-      "src": "/icon.png",
+      "src": "/icon-192x192.png",
       "sizes": "192x192",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
     },
     {
       "src": "/icon.png",
-      "sizes": "512x512",
-      "type": "image/png"
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
     }
-  ]
+  ],
+  "shortcuts": [
+    {
+      "name": "Aşı Takvimi",
+      "short_name": "Aşılar",
+      "description": "Bebek aşı takvimini görüntüle",
+      "url": "/asi-takvimi",
+      "icons": [{ "src": "/icon-192x192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Gelişim Takibi",
+      "short_name": "Gelişim",
+      "description": "Bebek gelişimini takip et",
+      "url": "/gelisim",
+      "icons": [{ "src": "/icon-192x192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Takas",
+      "short_name": "Takas",
+      "description": "Bebek ürünleri takas yap",
+      "url": "/takas",
+      "icons": [{ "src": "/icon-192x192.png", "sizes": "192x192" }]
+    }
+  ],
+  "related_applications": [],
+  "prefer_related_applications": false
 }

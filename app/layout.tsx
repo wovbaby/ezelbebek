@@ -19,8 +19,60 @@ export const metadata: Metadata = {
     startupImage: [],
   },
   icons: {
-    icon: "/icon.png", 
-    apple: "/icon.png", 
+    icon: [
+      { url: "/icon.png", sizes: "192x192", type: "image/png" },
+      { url: "/icon-512x512.png", sizes: "512x512", type: "image/png" },
+    ],
+    apple: [
+      { url: "/icon.png", sizes: "192x192" },
+    ],
+    shortcut: "/icon.png",
+  },
+  applicationName: "Ezel Bebek",
+  authors: [{ name: "Ezel Bebek" }],
+  generator: "Next.js",
+  keywords: ["bebek", "takip", "gelişim", "aşı", "takas", "anne", "çocuk"],
+  referrer: "origin-when-cross-origin",
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
+  openGraph: {
+    type: "website",
+    locale: "tr_TR",
+    url: "https://ezelbebek.com",
+    siteName: "Ezel Bebek",
+    title: "Ezel Bebek - Bebek Takip ve Takas Platformu",
+    description: "Bebek gelişimi, aşı takvimi ve ürün takası için güvenli platform",
+    images: [
+      {
+        url: "/icon-512x512.png",
+        width: 512,
+        height: 512,
+        alt: "Ezel Bebek Logo",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Ezel Bebek",
+    description: "Bebek Takip ve Takas Platformu",
+    images: ["/icon-512x512.png"],
+  },
+  formatDetection: {
+    telephone: false,
+  },
+  other: {
+    "msapplication-TileColor": "#2563eb",
+    "msapplication-config": "none",
+    "theme-color": "#2563eb",
   },
 };
 
